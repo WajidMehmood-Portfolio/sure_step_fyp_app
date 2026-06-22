@@ -1,0 +1,66 @@
+SURE_STEP/
+└── lib/
+    ├── helpers/
+    │   ├── dialog_helper.dart
+    │   ├── navigation_service.dart
+    │   ├── route_constants.dart
+    │   └── ui_helpers.dart
+
+    ├── models/
+    │   ├── shoe_model.dart
+    │   └── user_model.dart
+
+    ├── screens/
+    │   ├── admin/
+    │   │   ├── admin_dashboard_screen.dart
+    │   │   ├── admin_login_screen.dart
+    │   │   ├── admin_shoe_form_screen.dart
+    │   │   ├── admin_shoes_screen.dart
+    │   │   ├── admin_user_form_screen.dart
+    │   │   └── admin_users_screen.dart
+    │   ├── profile/
+    │   │   └── edit_profile_screen.dart
+    │   ├── shoes/
+    │   │   ├── shoe_detail_screen.dart
+    │   │   └── shoe_list_screen.dart
+    │   ├── profile/
+    │   │   └── shoes/
+    │   │       ├── about_us_screen.dart
+    │   │       ├── activity_info_screen.dart
+    │   │       ├── care_guidance_screen.dart
+    │   │       ├── dashboard_screen.dart
+    │   │       ├── demo_screen.dart
+    │   │       ├── foot_size_screen.dart
+    │   │       ├── forgot_password_screen.dart
+    │   │       ├── login_screen.dart
+    │   │       ├── measurement_screen.dart
+    │   │       ├── personal_info_screen.dart
+    │   │       ├── signup_screen.dart
+    │   │       ├── splash_screen.dart
+    │   │       ├── ulcer_detection_screen.dart
+    │   │       └── weight_info_screen.dart
+
+    ├── services/
+    │   ├── admin_service.dart
+    │   ├── api_service.dart
+    │   ├── auth_service.dart
+    │   ├── constants.dart
+    │   ├── foot_measurement_service.dart
+    │   ├── shoe_service.dart
+    │   └── ulcer_service.dart
+
+    ├── widgets/
+    │   ├── app_drawer.dart
+    │   ├── custom_text_field.dart
+    │   ├── modern_widgets.dart
+    │   ├── profile_options_sheet.dart
+    │   ├── profile_popup.dart
+    │   ├── shoe_card.dart
+    │   ├── toggler_menu.dart
+    │   ├── ulcer_card.dart
+    │   └── main.dart
+
+1. Login-> Dashboard->Ulcer detection-> Foot measurement-> Shoe list screen -> Shoe detail screen
+2. Signup -> Personal info four screens -> Dashbaord -> Ulcer detection-> Foot measurement-> Shoe list screen -> Shoe detail screen
+3. Reset Passowrd-> Login Screen
+4. Admin login screen -> Admin Dashbaord 1. admin user screen 2. Shoe user screen
